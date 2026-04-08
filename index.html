@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Зауре - 50 жас мерейтой</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="bg-overlay"></div>
+
+<div class="container">
+  <header class="fade">
+    <h1 class="shimmer-text">Мерейтойға шақыру</h1>
+    <div class="subtitle-wrap">
+      <span class="line"></span>
+      <h2>50 жас</h2>
+      <span class="line"></span>
+    </div>
+  </header>
+
+  <div class="info fade">
+    <p class="greeting">Құрметті қонақтар!</p>
+    <p class="main-text">
+      Өміріміздің айтулы белесі — аяулы жарымыз, анамыз <strong>Зауренің</strong> 50 жасқа толған салтанатты мерейтойын бірге атап өтуге шақырамыз!
+    </p>
+    
+    <div class="details-grid">
+      <div class="detail-item">
+        <span class="icon">📅</span>
+        <p><strong>Күні:</strong> 7 мамыр, 2026 жыл</p>
+      </div>
+      <div class="detail-item">
+        <span class="icon">⏰</span>
+        <p><strong>Уақыты:</strong> 17:00</p>
+      </div>
+      <div class="detail-item full-width">
+        <span class="icon">📍</span>
+        <p><strong>Мекен-жайы:</strong> "Tumar Plaza"<br>Гүлдала ауылы, Шыңғыстау көшесі, 2</p>
+      </div>
+    </div>
+    <p class="hosts">Той иелері: <strong>Мейрамбек-Зауре</strong></p>
+  </div>
+
+  <div class="photo-wrap fade">
+    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1000" alt="Шикарный зал" class="main-photo">
+  </div>
+
+  <div class="timer-section fade">
+    <p>Салтанатты кешке дейін:</p>
+    <div id="timer"></div>
+  </div>
+
+  <div class="map-section fade">
+    <h3 class="shimmer-text">Мекен-жайымыз:</h3>
+    <p>Tumar Plaza (Құлжа тас жолы)</p>
+    <a href="https://2gis.kz/almaty/geo/70000001110742286" target="_blank" class="btn-2gis">
+      📍 2GIS картасында ашу
+    </a>
+  </div>
+
+  <section class="rsvp-section fade">
+    <form id="rsvp-form">
+      <p>Келетініңізді растауыңызды сұраймыз:</p>
+      <div class="input-group">
+        <input type="text" id="name" placeholder="Аты-жөніңіз" required>
+      </div>
+      <button type="submit" class="btn-chic">Мен келемін</button>
+    </form>
+  </section>
+</div>
+
+<audio id="music" loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-happyrock.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
